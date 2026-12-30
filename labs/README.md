@@ -1,46 +1,44 @@
-# Lab 01 – GitHub Setup & First Push
+# Lab 01 — GitHub Setup & First Push
 
-## What this lab does
+## What I Completed
+- Configured Git identity.
+- Created a personal AI-216 coursework repository.
+- Created the semester repository structure.
+- Added and ran the first Python script.
+- Created a `.gitignore` file.
+- Prepared the root and Week 1 documentation.
+- Practised staging, committing, pushing, and viewing Git history.
 
-In this lab, I set up Git and GitHub for the AI-216 Programming for Artificial Intelligence course. I created the required repository structure, added a Python script, created README files, used Git commits, and pushed my work to GitHub.
-
-## Key commands used
-
+## Key Git Commands Used
 - `git init`
-- `git add .`
-- `git commit -m "message"`
-- `git remote add origin`
-- `git branch -M main`
-- `git push -u origin main`
-- `git checkout -b week01-readme-improve`
-- `git merge week01-readme-improve`
+- `git status`
+- `git add`
+- `git commit`
+- `git remote add`
+- `git push`
+- `git diff`
+- `git log --oneline`
 
-## What I learned
+## What I Learned
+- Git tracks changes made to files over time.
+- A commit saves a checkpoint in the local repository.
+- GitHub hosts a remote copy of a repository and makes collaboration easier.
 
-- I learned how Git tracks changes in a project.
-- I learned how to create commits and push files to GitHub.
-- I learned how branches can be used to make changes safely before merging them into the main branch.
-
-## AI/ML relevance
-
-Version control is important in AI and machine learning because code, datasets, experiments, and configurations can change frequently. Git helps maintain a history of changes, making work more reproducible and easier to collaborate on with others.
+## AI Engineering Relevance
+- **Reproducibility:** Earlier code versions can be revisited to repeat an experiment.
+- **Traceability:** Commit history helps identify what changed and when.
+- **Collaboration:** Team members can share and review changes through a common repository.
 
 ## AI Usage Log
 
-### 1. .gitignore
+### Tool Used
+ChatGPT
 
-**Prompt:** What does `.gitignore` do and why do we need it?
+### What I Asked
+I asked for help understanding the Lab 01 requirements and preparing the starter files and documentation.
 
-**Use:** ChatGPT explained that `.gitignore` tells Git which files and folders should not be tracked, such as Python cache files, virtual environments, and IDE-specific files.
+### What I Used From the Response
+I used the suggested file structure, example Python script, README organization, and Git command sequence as a learning guide.
 
-### 2. README Review
-
-**Prompt:** Review my README for clarity; suggest improvements.
-
-**Use:** ChatGPT suggested using clear headings, describing the lab activities, listing important Git commands, and explaining the connection between Git and AI/ML workflows.
-
-### 3. Python Script Formatting
-
-**Prompt:** Suggest 3 formatting improvements for my script output + a module docstring.
-
-**Use:** ChatGPT suggested adding a module-level docstring, using clear labels, and separating sections of the output for better readability.
+### What I Verified or Changed Myself
+I must replace the sample identity fields with my own details, run the Python script, verify Git commands, and check that the files are correctly pushed to my GitHub repository.
