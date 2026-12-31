@@ -1,0 +1,6 @@
+record_id,site,machine_type,temperature_c,vibration_mm_s,runtime_hours,days_since_service
+NEW-001,Site-A,pump,91.5,8.4,8200.0,310
+NEW-002,Site-B,fan,61.0,2.1,1100.0,25
+NEW-003,Site-D,compressor,85.2,,6400.0,240
+NEW-004,,pump,68.4,3.5,3200.0,90
+NEW-005,Site-C,fan,,9.2,8900.0,340
